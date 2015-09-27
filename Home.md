@@ -1,1 +1,1 @@
-Welcome to the cordova-custom-config wiki!
+See the [TODO list](https://github.com/dpa99c/cordova-custom-config/wiki/TODO)
