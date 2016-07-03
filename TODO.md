@@ -1,4 +1,4 @@
-**v2 [IN PROGRESS] **
+**v2 [IN PROGRESS]**
 
 - Complete rewrite of the plugin to support adding/removing/merging/replacing preferences and config-file elements by specifying operation mode (add/remove/replace/merge)
 - Remove redundant backup/restore behaviour
